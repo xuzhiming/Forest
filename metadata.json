@@ -1,0 +1,6 @@
+{
+  "name": "炽焰灵林 · Solar Orb Forest",
+  "description": "基于参考图构建的交互式3D奇幻森林场景：悬浮熔金光球、林间牡鹿剪影、古木苍枝与流火溪水。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
