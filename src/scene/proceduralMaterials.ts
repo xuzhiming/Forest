@@ -1,9 +1,8 @@
 import * as THREE from 'three';
 import { createSeededRandom, ORB_CENTER } from './sceneConfig';
-
-const BARK_TEXTURE_URL = '/src/assets/images/tex_ancient_bark_1796889005432.jpg';
-const ROCK_TEXTURE_URL = '/src/assets/images/tex_mossy_basalt_1796889006536.jpg';
-const FLOOR_TEXTURE_URL = '/src/assets/images/tex_forest_floor_1796889006859.jpg';
+import BARK_TEXTURE_URL from '../assets/images/tex_ancient_bark_1796889005432.jpg';
+import ROCK_TEXTURE_URL from '../assets/images/tex_mossy_basalt_1796889006536.jpg';
+import FLOOR_TEXTURE_URL from '../assets/images/tex_forest_floor_1796889006859.jpg';
 
 export interface ProceduralTextureBundle {
   barkColor: THREE.Texture;

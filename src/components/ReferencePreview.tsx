@@ -6,8 +6,7 @@ interface ReferencePreviewProps {
   onClose: () => void;
 }
 
-const REFERENCE_IMAGE_URL =
-  '/assets/aistudio/Weixin_Image_20261117010020_8_1093_12842485.png';
+const REFERENCE_IMAGE_URL = `${import.meta.env.BASE_URL}assets/aistudio/Weixin_Image_20261117010020_8_1093_12842485.png`;
 
 export function ReferencePreview({ visible, onClose }: ReferencePreviewProps) {
   const [imgError, setImgError] = useState(false);
